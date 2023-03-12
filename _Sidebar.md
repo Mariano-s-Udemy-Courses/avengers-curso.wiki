@@ -1,6 +1,6 @@
 ## [Home](Home)
 
-## [Contacto](Contacto)
-## [Acerca de...](About)
+[Contacto](Contacto)
+[Acerca de...](About)
 
 ### Footer
